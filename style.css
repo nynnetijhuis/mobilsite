@@ -1,0 +1,90 @@
+/*************** Reset *********************/
+* {
+  margin: 0.2rem;
+  padding: 0.1rem;
+  box-sizing: border-box;
+}
+header {
+  background-color: #dcbcd5;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/*************** font ******************/
+@font-face {
+  font-family: "montserratthin_italic";
+  src: url("montserrat-italic-variablefont_wght-webfont.woff2") format("woff2"),
+    url("montserrat-italic-variablefont_wght-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1 {
+  color: #aa6b9c;
+  font-family: "Cormorant", serif;
+  font-size: 5rem;
+  font-weight: 800;
+}
+h2 {
+  font-family: "montserratthin_italic", sans-serif;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  margin-top: 2rem;
+}
+
+p {
+  margin-bottom: 1.5rem;
+}
+
+ul {
+  margin-left: 2rem;
+}
+
+main {
+  padding: 10px;
+}
+
+/*************** link ******************/
+.box {
+  display: block;
+  margin-top: 30px;
+  margin-bottom: 40px;
+  font-size: 1.2rem;
+}
+/******************* billede ************/
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+img {
+  border: 7px solid rgb(138, 22, 122);
+}
+
+/***************** tekst ***************/
+p {
+  font-size: 1.2rem;
+  margin-block: 0.8rem;
+}
+
+/******************* box ******************/
+
+dd {
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+dt {
+  font-weight: bold;
+}
+dl {
+  border: 2px solid rgb(238, 186, 236);
+  margin-bottom: 25px;
+}
+
+footer {
+  background-color: #dcbcd5;
+  padding: 20px;
+  font-size: 1rem;
+}
